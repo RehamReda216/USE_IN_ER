@@ -1,0 +1,133 @@
+.ts-row {
+  position: relative;
+  align-items: center;
+  padding-block: 36px;
+  background: linear-gradient(
+    transparent 6%,
+    var(--band) 6%,
+    var(--band) 94%,
+    transparent 94%
+  );
+}
+
+.ts-c {
+  margin: 0;
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 26px;
+  padding: 26px 28px;
+  box-shadow: var(--shadow);
+  transform: rotate(1deg);
+}
+
+.ts-c.dk {
+  background: #0b3d37;
+  color: #fff;
+  transform: rotate(-1deg);
+}
+
+.ts-q {
+  display: block;
+  font: 800 52px/1 serif;
+  font-style: normal;
+  color: #d19afc;
+  text-align: left;
+  height: 34px;
+}
+
+.ts-c.dk .ts-q {
+  color: #e4f179;
+}
+
+.ts-c blockquote {
+  margin: 0 0 16px;
+  font: 700 19px/1.9 var(--f-body);
+}
+
+.ts-c figcaption {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.ts-c.dk figcaption {
+  color: #b9d4cb;
+}
+
+.ts-chips {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: var(--s3);
+}
+
+.ts-l {
+  color: var(--muted);
+  font-size: 15px;
+  margin-inline-end: 6px;
+}
+
+.chp {
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 14px;
+  box-shadow: var(--shadow);
+}
+
+.chp.l {
+  background: #e4f179;
+  color: #0a3e36;
+}
+
+.chp.v {
+  background: #d9c6f4;
+  color: #0a3e36;
+}
+
+@media (max-width: 1000px) {
+  .ts-row {
+    background: none;
+    padding-block: 0;
+  }
+  .ts-c,
+  .ts-c.dk {
+    transform: none;
+  }
+}
+
+#voices .ts-row > .c6 {
+  grid-column: span 5;
+  min-width: 0;
+}
+
+#voices .ts-c {
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+
+#voices .ts-c figcaption {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+#voices .ts-c figcaption::before {
+  content: "";
+  flex: 0 0 14px;
+  height: 2px;
+  border-radius: 2px;
+  background: #d9e57a;
+}
+
+#voices .ts-c.dk figcaption::before {
+  background: #e4f179;
+}
+
+@media (max-width: 680px) {
+  #voices .ts-row > .c6 {
+    grid-column: 1/-1;
+  }
+}

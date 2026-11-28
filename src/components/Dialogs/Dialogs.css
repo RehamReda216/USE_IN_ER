@@ -1,0 +1,82 @@
+.inline-style-35 {
+  padding: 0;
+  margin-top: 12px;
+}
+
+.inline-style-36 {
+  margin-top: 16px;
+}
+
+.inline-style-37 {
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+dialog {
+  width: calc(100% - 32px);
+  max-width: 520px;
+  padding: var(--s3);
+  border: 0;
+  border-radius: 24px;
+  background: var(--surface);
+  color: var(--ink);
+}
+
+dialog::backdrop {
+  background: #06231dcc;
+}
+
+dialog h2 {
+  margin: 4px 0 8px;
+  font-size: 24px;
+}
+
+dialog p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.dx {
+  float: inline-start;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--violet);
+  color: #0a3e36;
+  cursor: pointer;
+}
+
+.opt {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font: 500 14px var(--f-body);
+  text-align: start;
+  cursor: pointer;
+}
+
+.opt.ok {
+  border-color: transparent;
+  background: var(--lime);
+  color: #0a3e36;
+}
+
+.opt.no {
+  border-color: transparent;
+  background: var(--violet);
+  color: #0a3e36;
+}
+
+.fb {
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 14px;
+}
