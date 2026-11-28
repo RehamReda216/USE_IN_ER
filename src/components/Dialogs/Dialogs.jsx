@@ -26,13 +26,14 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
   return (
     <>
       <dialog
+        className="w-[calc(100%-32px)] max-w-[520px] border-0 rounded-[24px] bg-surface p-[var(--s3)] text-ink"
         id="dGuide"
         ref={guideRef}
         aria-labelledby="guide-dialog-title"
         onClick={(e) => e.target === e.currentTarget && onClose()}
       >
         <button
-          className="dx"
+          className="h-9 w-9 cursor-pointer rounded-[10px] border-0 bg-violet text-teal"
           type="button"
           aria-label="إغلاق"
           onClick={onClose}
@@ -40,8 +41,12 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
           ✕
         </button>
         <span className="kicker">الدليل الميداني</span>
-        <h2 id="guide-dialog-title">من الخطة إلى إعادة التقييم</h2>
-        <p>اتبع التسلسل واذكر حدود الصورة؛ الفحص المحدود لا يُسجَّل سلبياً.</p>
+        <h2 className="my-[4px] mb-2 text-[24px]" id="guide-dialog-title">
+          من الخطة إلى إعادة التقييم
+        </h2>
+        <p className="text-[14px] text-muted">
+          اتبع التسلسل واذكر حدود الصورة؛ الفحص المحدود لا يُسجَّل سلبياً.
+        </p>
         <ol className="chk dialog-checklist">
           <li>
             <b className="en">Plan</b> — اقرأ الأعراض والعلامات الحيوية وحدد
@@ -62,13 +67,14 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
         </ol>
       </dialog>
       <dialog
+        className="w-[calc(100%-32px)] max-w-[520px] border-0 rounded-[24px] bg-surface p-[var(--s3)] text-ink"
         id="dBook"
         ref={bookRef}
         aria-labelledby="book-dialog-title"
         onClick={(e) => e.target === e.currentTarget && onClose()}
       >
         <button
-          className="dx"
+          className="h-9 w-9 cursor-pointer rounded-[10px] border-0 bg-violet text-teal"
           type="button"
           aria-label="إغلاق"
           onClick={onClose}
@@ -76,12 +82,14 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
           ✕
         </button>
         <span className="kicker">ورشة حضورية · مكة المكرمة</span>
-        <h2 id="book-dialog-title">خطوات حجز مقعدك</h2>
-        <p>
+        <h2 className="my-[4px] mb-2 text-[24px]" id="book-dialog-title">
+          خطوات حجز مقعدك
+        </h2>
+        <p className="text-[14px] text-muted">
           ١) اسأل عن الموعد والسعر. ٢) استلم تفاصيل الموقع وسياسة الاعتذار. ٣)
           أكّد بياناتك مع المنظم.
         </p>
-        <p className="dialog-action">
+        <p className="dialog-action text-[14px] text-muted">
           <a
             className="btn btn-pri"
             target="_blank"
@@ -91,11 +99,12 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
             متابعة الحجز عبر واتساب
           </a>
         </p>
-        <p className="dialog-note">
+        <p className="dialog-note text-[14px] text-muted">
           يُربط الزر برقم الحجز الرسمي عند تزويدنا به.
         </p>
       </dialog>
       <dialog
+        className="w-[calc(100%-32px)] max-w-[520px] border-0 rounded-[24px] bg-surface p-[var(--s3)] text-ink"
         id="dCase"
         ref={caseRef}
         aria-labelledby="cT"
@@ -103,7 +112,7 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
         onClick={(e) => e.target === e.currentTarget && onClose()}
       >
         <button
-          className="dx"
+          className="h-9 w-9 cursor-pointer rounded-[10px] border-0 bg-violet text-teal"
           type="button"
           aria-label="إغلاق"
           onClick={onClose}
@@ -113,8 +122,10 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
         <span className="kicker" id="cK">
           حالة تدريبية {(caseIndex ?? 0) + 1} / 10 · Plan · الخطوة 1/5
         </span>
-        <h2 id="cT">{clinicalCases[caseIndex ?? 0]?.title}</h2>
-        <p id="case-description">
+        <h2 className="my-[4px] mb-2 text-[24px]" id="cT">
+          {clinicalCases[caseIndex ?? 0]?.title}
+        </h2>
+        <p className="text-[14px] text-muted" id="case-description">
           رجل عمره 58 عاماً حضر للطوارئ بدوخة وتعرّق. BP 86/54، HR 118، RR 24،
           SpO₂ 95%. ما أول خطوة؟
         </p>
@@ -123,7 +134,13 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
             <button
               type="button"
               key={option}
-              className={`opt${selected === index ? (index === 0 ? " ok" : " no") : ""}`}
+              className={`mt-2 block w-full cursor-pointer rounded-xl border border-line bg-surface p-3 text-start text-[14px] font-medium text-ink ${
+                selected === index
+                  ? index === 0
+                    ? "border-transparent bg-lime text-teal"
+                    : "border-transparent bg-violet text-teal"
+                  : ""
+              }`}
               onClick={() => setSelected(index)}
             >
               {option}
@@ -131,7 +148,10 @@ export default function Dialogs({ activeDialog, caseIndex, onClose }) {
           ))}
         </div>
         {selected !== null && (
-          <div className="fb" id="cF">
+          <div
+            className="mt-3 rounded-xl bg-[var(--soft)] p-3 text-[14px]"
+            id="cF"
+          >
             الأولوية لتقييم المريض والاستجابة للحالة الحرجة؛ POCUS جزء من
             التقييم ولا يؤخر الإنعاش، والصورة غير الحاسمة ليست نتيجة سلبية.
           </div>

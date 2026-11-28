@@ -8,58 +8,58 @@ export default function Features() {
     >
       <div className="head">
         <div>
-          <span className="kicker">لماذا هذا الكورس؟</span>
-          <h2 id="features-title">
-            ما الذي <mark>يُميّز</mark> <span className="en">USE in ER</span>؟
+          <span className="kicker font-medium text-[#27504a] dark:text-ink">لماذا هذا الكورس؟</span>
+          <h2 className="font-extrabold text-ink" id="features-title">
+            ما الذي <mark className="rounded-[0.32em] bg-lime px-[0.3em] text-teal">يُميّز</mark> <span className="en">USE in ER</span>؟
           </h2>
         </div>
-        <p>من صورة السونار إلى القرار بجانب السرير، بمسار تدريبي واضح ومتصل.</p>
+        <p className="max-w-[340px] text-[15px] text-muted">من صورة السونار إلى القرار بجانب السرير، بمسار تدريبي واضح ومتصل.</p>
       </div>
-      <div className="s2-row">
-        <figure className="vis vis-probe c5">
+      <div className="s2-row grid grid-cols-[repeat(12,minmax(0,1fr))] items-center gap-[var(--gap)] py-8">
+        <figure className="vis vis-probe c5 m-0 aspect-[4/3] overflow-hidden rounded-[28px] border-[6px] border-white bg-[var(--mint)] shadow-[var(--shadow)]">
           <div
-            className="vp"
+            className="vp h-full w-full"
             role="img"
             aria-label="مسبار سونار على ذراع متدرب أثناء الفحص"
           />
         </figure>
-        <figure className="vis vis-book c4">
+        <figure className="vis vis-book c4 m-0 aspect-[4/3] overflow-hidden rounded-[28px] border-[6px] border-white bg-[var(--mint)] shadow-[var(--shadow)]">
           <img
             src="/assets/images/image-004.jpg"
             alt="دليل المتدرب المصوّر مفتوحاً مع قلم تمييز"
-            className="vis-book-image"
+            className="block h-full w-full object-cover"
             loading="lazy"
           />
         </figure>
-        <div className="s2-lime c3">
-          <b className="en">6</b>
-          <span>ساعات تطبيق عملي</span>
-          <small>تدريب مباشر وإشراف كامل</small>
+        <div className="s2-lime c3 grid gap-1 rounded-[28px] bg-lime px-5 py-[22px] text-teal shadow-[var(--shadow)]">
+          <b className="text-[52px] font-extrabold leading-none en">6</b>
+          <span className="text-[20px] font-extrabold leading-[1.4]">ساعات تطبيق عملي</span>
+          <small className="text-[13.5px] text-[#3f5a52]">تدريب مباشر وإشراف كامل</small>
         </div>
       </div>
-      <div className="s2-items g12">
-        <article className="s2-i c5">
-          <i className="num">1</i>
-          <span className="eb">01 / Data</span>
-          <h3>تفسير بيانات السونار</h3>
-          <p>
+      <div className="s2-items g12 mt-[var(--s4)]">
+        <article className="s2-i c5 relative">
+          <i className="num mb-[14px] grid h-9 w-9 place-items-center rounded-full bg-lime text-[13px] font-bold not-italic text-teal">1</i>
+          <span className="block text-right font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#587c73] [direction:ltr]">01 / Data</span>
+          <h3 className="my-1 mb-2 text-[22px]">تفسير بيانات السونار</h3>
+          <p className="text-[15px] leading-[1.8] text-muted">
             تميّز الطبيعي من غير الطبيعي، وتفهم حدود الصورة، وتربطها بقية بيانات
             المريض.
           </p>
         </article>
-        <article className="s2-i c4">
-          <i className="num v">2</i>
-          <span className="eb">02 / Hybrid</span>
-          <h3>نموذج هجين مستمر</h3>
-          <p>
+        <article className="s2-i c4 relative">
+          <i className="num mb-[14px] grid h-9 w-9 place-items-center rounded-full bg-violet text-[13px] font-bold not-italic text-teal">2</i>
+          <span className="block text-right font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#587c73] [direction:ltr]">02 / Hybrid</span>
+          <h3 className="my-1 mb-2 text-[22px]">نموذج هجين مستمر</h3>
+          <p className="text-[15px] leading-[1.8] text-muted">
             تجربة قبل الورشة، تطبيق حضوري، ثم مراجعة قصيرة تثبّت المعلومة بعدها.
           </p>
         </article>
-        <article className="s2-i c3">
-          <i className="num">3</i>
-          <span className="eb">03 / Pathway</span>
-          <h3>رحلة تفكير منظّمة</h3>
-          <p>خمس خطوات تحوّل الأسئلة الجافة إلى تجربة سريرية متكاملة.</p>
+        <article className="s2-i c3 relative">
+          <i className="num mb-[14px] grid h-9 w-9 place-items-center rounded-full bg-lime text-[13px] font-bold not-italic text-teal">3</i>
+          <span className="block text-right font-mono text-[11px] font-medium uppercase tracking-[0.14em] text-[#587c73] [direction:ltr]">03 / Pathway</span>
+          <h3 className="my-1 mb-2 text-[22px]">رحلة تفكير منظّمة</h3>
+          <p className="text-[15px] leading-[1.8] text-muted">خمس خطوات تحوّل الأسئلة الجافة إلى تجربة سريرية متكاملة.</p>
         </article>
       </div>
     </section>

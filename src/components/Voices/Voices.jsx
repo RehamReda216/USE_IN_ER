@@ -15,32 +15,32 @@ export default function Voices() {
         </div>
         <p>انطباعات حقيقية بعد أسبوعين من الورشة، منشورة بموافقة وبلا أسماء.</p>
       </div>
-      <div className="ts-row g12">
-        <figure className="ts-c c6">
-          <i className="ts-q" aria-hidden="true">
+      <div className="ts-row g12 relative items-center py-9">
+        <figure className="ts-c c6 m-0 rotate-[1deg] rounded-[26px] bg-surface px-7 py-[26px] text-ink shadow-[var(--shadow)]">
+          <i className="block h-[34px] text-left font-serif text-[52px] font-extrabold leading-none not-italic text-violet" aria-hidden="true">
             ”
           </i>
-          <blockquote>
+          <blockquote className="m-0 mb-4 text-[19px] font-bold leading-[1.9]">
             ورشة جميلة ومدرب هادئ ومرن، ومرونة من المنظمين في التعامل والتفاهم.
           </blockquote>
-          <figcaption>مشارك في الدفعة الأولى</figcaption>
+          <figcaption className="flex items-center gap-2 text-[13px] text-muted">مشارك في الدفعة الأولى</figcaption>
         </figure>
-        <figure className="ts-c dk c6">
-          <i className="ts-q" aria-hidden="true">
+        <figure className="ts-c dk c6 m-0 rotate-[-1deg] rounded-[26px] bg-teal px-7 py-[26px] text-white shadow-[var(--shadow)]">
+          <i className="block h-[34px] text-left font-serif text-[52px] font-extrabold leading-none not-italic text-lime" aria-hidden="true">
             ”
           </i>
-          <blockquote>
+          <blockquote className="m-0 mb-4 text-[19px] font-bold leading-[1.9]">
             الشرح المبسّط والتطبيق، حتى الوصول لأفضل نتيجة.
           </blockquote>
-          <figcaption>مشارك في الدفعة الأولى</figcaption>
+          <figcaption className="flex items-center gap-2 text-[13px] text-[#b9d4cb]">مشارك في الدفعة الأولى</figcaption>
         </figure>
       </div>
-      <div className="ts-chips">
-        <span className="ts-l">انطباعات حرّة كما كُتبت</span>
-        <span className="chp l">رائع</span>
-        <span className="chp">ممتازة</span>
-        <span className="chp v">جيد جدًا</span>
-        <span className="chp">لا بأس به</span>
+      <div className="mt-[var(--s3)] flex flex-wrap items-center gap-[10px]">
+        <span className="me-[6px] text-[15px] text-muted">انطباعات حرّة كما كُتبت</span>
+        <span className="rounded-full bg-lime px-5 py-2 text-[14px] font-bold text-teal shadow-[var(--shadow)]">رائع</span>
+        <span className="rounded-full bg-surface px-5 py-2 text-[14px] font-bold text-ink shadow-[var(--shadow)]">ممتازة</span>
+        <span className="rounded-full bg-violet px-5 py-2 text-[14px] font-bold text-teal shadow-[var(--shadow)]">جيد جدًا</span>
+        <span className="rounded-full bg-surface px-5 py-2 text-[14px] font-bold text-ink shadow-[var(--shadow)]">لا بأس به</span>
       </div>
     </section>
   );

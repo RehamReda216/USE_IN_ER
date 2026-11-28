@@ -1,14 +1,4 @@
-.ticker {
-  background: #e6f0ee;
-  color: #0a3e36;
-  border-radius: 999px;
-  padding: 14px 8px;
-  margin: var(--s4) 0 var(--s5);
-  box-shadow: 0 0 0 1px #c8dedc;
-}
-
 .tk-view {
-  overflow: hidden;
   direction: ltr;
   -webkit-mask-image: linear-gradient(
     to right,
@@ -27,26 +17,7 @@
 }
 
 .tk-track {
-  display: flex;
-  width: max-content;
   animation: tick 120s linear infinite;
-}
-
-.tk-group {
-  display: flex;
-  flex: none;
-  align-items: center;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.tk-group li {
-  direction: rtl;
-  white-space: nowrap;
-  font: 700 15px var(--f-body);
-  padding: 0 22px;
-  color: #0a3e36;
 }
 
 .tk-sep {
@@ -60,10 +31,6 @@
 }
 
 @media (max-width: 560px) {
-  .tk-group li {
-    font-size: 14px;
-    padding: 0 16px;
-  }
 }
 
 @media (prefers-reduced-motion: reduce) {
